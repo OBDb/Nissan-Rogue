@@ -1,0 +1,13 @@
+command_id: 7E0.7E8.221102|din=C0,dout=81
+test_cases:
+- expected_values:
+    ROGUE_7E0_1102_RAW: 0
+  response: |-
+    2211021
+    7E80462110200
+- expected_values:
+    ROGUE_7E0_1102_RAW: 0
+  response: '7E80462110200'
+- expected_values:
+    ROGUE_7E0_1102_RAW: 74
+  response: 7E8046211024A

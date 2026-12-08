@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22122A|din=C0
+test_cases:
+- expected_values:
+    ROGUE_CRUISE_SET_VSS: 24.075
+  response: 7E80562122A01AC

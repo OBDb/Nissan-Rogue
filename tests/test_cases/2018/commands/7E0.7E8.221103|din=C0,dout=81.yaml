@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221103|din=C0,dout=81
+test_cases:
+- expected_values:
+    ROGUE_VPWR_ECM: 12.16
+  response: '7E80462110398'
+- expected_values:
+    ROGUE_VPWR_ECM: 14.56
+  response: 7E804621103B6

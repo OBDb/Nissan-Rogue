@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    ROGUE_FLI_1114: 0
+  response: '7E80462111400'
+- expected_values:
+    ROGUE_FLI_1114: 27.05882
+  response: '7E80462111445'
