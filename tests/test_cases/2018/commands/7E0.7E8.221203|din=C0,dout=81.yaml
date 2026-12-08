@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221203|din=C0,dout=81
+test_cases:
+- expected_values:
+    ROGUE_MIL_DIST: 0
+  response: '7E8056212030000'
+- expected_values:
+    ROGUE_MIL_DIST: 10
+  response: 7E805621203000A

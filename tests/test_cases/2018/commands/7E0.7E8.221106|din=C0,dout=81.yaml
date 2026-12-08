@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221106|din=C0,dout=81
+test_cases:
+- expected_values:
+    ROGUE_IAT_1106: 7
+  response: '7E80462110639'
+- expected_values:
+    ROGUE_IAT_1106: 59
+  response: 7E8046211066D
