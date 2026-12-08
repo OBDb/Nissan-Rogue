@@ -100,7 +100,7 @@
   ]},
 { "hdr": "744", "rax": "764", "cmd": {"22": "F467"}, "freq": 1, "filter": { "to": 2013, "from": 2021 }, "dbgfilter": { "years": [2025], "from": 2027 },
   "signals": [
-    {"id": "ROGUE_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "nullmax": 214, "unit": "celsius" }, "name": "Engine coolant temperature"}
+    {"id": "ROGUE_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "nullmax": 214, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "758", "rax": "778", "cmd": {"22": "0201"}, "freq": 5, "dbgfilter": { "to": 2014, "years": [2017], "from": 2021 },
   "signals": [
@@ -222,7 +222,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1209"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2017], "from": 2021 },
   "signals": [
-    {"id": "ROGUE_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow"}
+    {"id": "ROGUE_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow", "suggestedMetric": "massAirFlow"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1223"}, "freq": 1,
   "signals": [
@@ -257,7 +257,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1406"}, "freq": 5,
   "signals": [
-    {"id": "ROGUE_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature"}
+    {"id": "ROGUE_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "140E"}, "freq": 1,
   "signals": [
@@ -574,7 +574,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "cmd": {"22": "2170"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
-    {"id": "ROGUE_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "ROGUE_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B00"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
