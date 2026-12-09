@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.221304|din=C0,dout=81
+test_cases:
+- expected_values:
+    ROGUE_COMPUTER_AFTER_IGNITION: 1
+    ROGUE_HEATER_FAN_SWITCH: 1
+  response: '7E8056213049090'

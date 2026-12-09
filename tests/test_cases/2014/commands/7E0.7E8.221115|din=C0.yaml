@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221115|din=C0
+test_cases:
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 3.88
+  response: 7E804621115C2
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 3.9
+  response: 7E804621115C3
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 3.96
+  response: 7E804621115C6
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 4
+  response: 7E804621115C8
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 4.02
+  response: 7E804621115C9
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 4.04
+  response: 7E804621115CA
+- expected_values:
+    ROGUE_EVAP_P_SNS_V: 4.06
+  response: 7E804621115CB
