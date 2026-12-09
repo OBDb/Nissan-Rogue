@@ -1,4 +1,4 @@
-command_id: 723.735.220107
+command_id: 723.735.220107|f=2027-;-2020
 test_cases:
 - expected_values:
     ROGUE_RADAR_DISTANCE: 3.4
