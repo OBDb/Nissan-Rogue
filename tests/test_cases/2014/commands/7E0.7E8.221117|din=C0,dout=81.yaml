@@ -1,14 +1,8 @@
 command_id: 7E0.7E8.221117|din=C0,dout=81
 test_cases:
 - expected_values:
-    ROGUE_LOAD_1117: 20
-  response: '7E80462111733'
+    ROGUE_LOAD_1117: 12.15686
+  response: 7E8046211171F
 - expected_values:
-    ROGUE_LOAD_1117: 20.39216
-  response: '7E80462111734'
-- expected_values:
-    ROGUE_LOAD_1117: 23.13725
-  response: 7E8046211173B
-- expected_values:
-    ROGUE_LOAD_1117: 31.76471
-  response: '7E80462111751'
+    ROGUE_LOAD_1117: 90.98039
+  response: 7E804621117E8

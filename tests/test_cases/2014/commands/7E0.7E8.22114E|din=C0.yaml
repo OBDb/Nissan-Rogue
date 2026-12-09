@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114E|din=C0
+test_cases:
+- expected_values:
+    ROGUE_AF_ALPHA_B1: 18.03922
+  response: 7E80462114E2E
+- expected_values:
+    ROGUE_AF_ALPHA_B1: 34.90196
+  response: 7E80462114E59

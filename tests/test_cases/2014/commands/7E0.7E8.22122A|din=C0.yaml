@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     ROGUE_CRUISE_SET_VSS: 24.075
   response: 7E80562122A01AC
+- expected_values:
+    ROGUE_CRUISE_SET_VSS: 29.3625
+  response: 7E80562122A020A
+- expected_values:
+    ROGUE_CRUISE_SET_VSS: 85.6125
+  response: 7E80562122A05F2
+- expected_values:
+    ROGUE_CRUISE_SET_VSS: 93.4875
+  response: 7E80562122A067E

@@ -280,7 +280,7 @@
   "signals": [
     {"id": "ROGUE_FAN_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Cooling fan duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "117B"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "117B"}, "freq": 5, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "ROGUE_ALT_DUTY", "path": "Electrical", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "percent" }, "name": "Alternator duty"}
   ]},

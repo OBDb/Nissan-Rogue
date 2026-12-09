@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22120E|din=C0,dout=81
+test_cases:
+- expected_values:
+    ROGUE_PEDAL_POTENTIOMETER_TRACK_2_V: 0.79
+  response: 7E80562120E009E
+- expected_values:
+    ROGUE_PEDAL_POTENTIOMETER_TRACK_2_V: 1.27
+  response: 7E80562120E00FE
+- expected_values:
+    ROGUE_PEDAL_POTENTIOMETER_TRACK_2_V: 1.34
+  response: 7E80562120E010C
