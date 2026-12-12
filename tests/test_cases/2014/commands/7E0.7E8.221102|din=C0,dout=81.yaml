@@ -4,5 +4,5 @@ test_cases:
     ROGUE_7E0_1102_RAW: 0
   response: '7E80462110200'
 - expected_values:
-    ROGUE_7E0_1102_RAW: 69
-  response: '7E80462110245'
+    ROGUE_7E0_1102_RAW: 71
+  response: '7E80462110247'
