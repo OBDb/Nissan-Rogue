@@ -658,6 +658,10 @@
   "signals": [
     {"id": "ROGUE_TCM_SEL_SOL_MON", "path": "Transmission", "fmt": { "len": 8, "max": 0.255, "div": 1000, "unit": "amps" }, "name": "Select solenoid monitor current"}
   ]},
+{ "hdr": "7E1", "rax": "7E9", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "3048"}, "freq": 5, "filter": { "from": 2014, "to": 2020 },
+  "signals": [
+    {"id": "ROGUE_TCM_ATF_T_V2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1105"}, "freq": 1,
   "signals": [
     {"id": "ROGUE_EGR_T_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "Exhaust gas recirculation temperature sensor voltage"}
